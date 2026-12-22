@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Planos Bíblicos 2027</title>
+<meta name="description" content="Conheça os planos de leitura bíblica da Ponte BH para 2027 e escolha o seu.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Planos Bíblicos 2027 | A Ponte BH">
+<meta property="og:description" content="Conheça os planos de leitura bíblica e escolha o seu para ler com a gente.">
+<meta property="og:url" content="https://comunicaponte.github.io/planos-biblicos-2027/">
+<meta property="og:image" content="https://comunicaponte.github.io/planos-biblicos-2027/capa-caminho.jpg">
+<link rel="icon" href="logo.png">
+<meta name="claude:search" content="Página da Ponte BH que apresenta os planos de leitura bíblica para 2027. A pessoa escolhe um plano e vê uma estante com os 66 livros da Bíblia acender, toca nos livros, responde a duas perguntas para achar seu plano e abre o convite no YouVersion. Visual bege, marrom, branco e azul-escuro, com lombadas de livros ilustradas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--beige:#e6d8c3;--ink:#0c2340;--cream:#faf6ef;--sand:#efe5d6;--night:#0a1c35;--brown:#7a5638;--blue:#7a5230}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;letter-spacing:-.04em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,64px);font-weight:800}
+h2{font-size:clamp(32px,4.4vw,48px);font-weight:800}
+h3{font-size:22px;letter-spacing:-.02em;line-height:1.2}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+button,.btn{font:600 16px/1.2 Inter,system-ui,sans-serif;min-height:48px;padding:12px 20px;border-radius:12px;border:0;cursor:pointer;color:inherit;background:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.main{background:var(--ink);color:#fff}.line{box-shadow:inset 0 0 0 1.5px currentColor}
+
+#topo{background:var(--beige);padding-top:24px;padding-bottom:clamp(32px,4vw,56px)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:600;margin-bottom:clamp(24px,3vw,40px)}
+.head img{width:42px;display:block}
+.intro{display:grid;grid-template-columns:auto minmax(0,38ch);justify-content:space-between;align-items:end;gap:16px 48px}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:28px 0 22px;padding:6px;border-radius:18px;background:#d3bfa3}
+.tabs button{padding:10px 14px;text-align:left;line-height:1.25;transition:background .2s}
+.tabs small{display:block;font-weight:500;font-size:14px}
+.tabs [aria-pressed=true]{background:var(--ink);color:#fff}
+
+.shelf{--h:148px;display:grid;grid-template-columns:repeat(auto-fill,minmax(27px,1fr));background:repeating-linear-gradient(#0000 0 calc(var(--h) - 10px),#7a5638 calc(var(--h) - 10px) calc(var(--h) - 4px),#523721 calc(var(--h) - 4px) var(--h))}
+.shelf+h3{margin-top:14px}
+.lbl{font-size:15px;letter-spacing:0;font-weight:600}
+.bk{height:var(--h);min-height:0;padding:0 1px 10px;border-radius:0;display:flex;align-items:flex-end}
+.bk i{font-style:normal;position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:var(--t);border-radius:3px 3px 0 0;writing-mode:vertical-rl;transform:rotate(180deg);border-radius:0 0 3px 3px;font-size:13px;font-weight:600;letter-spacing:-.01em;overflow:hidden;white-space:nowrap;color:#6b4e33;box-shadow:inset 0 0 0 1px #7a563866;transition:background .35s,color .35s,transform .35s;transition-delay:calc(var(--n)*6ms)}
+.bk.on i{background:linear-gradient(90deg,#081a33,#1c3d66 45%,#12305a);color:#ffffff;box-shadow:inset 0 9px 0 -6px #e6d8c3,inset 0 -9px 0 -6px #e6d8c3}
+.bk.only i{background:linear-gradient(90deg,#5f3f25,#96693f 45%,#7a5230);color:#fff}
+.bk:hover i,.bk.sel i{transform:rotate(180deg) translateY(5px);transition-delay:0s}
+.bk.sel i{outline:3px solid #fff;outline-offset:-3px}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 40px;margin-top:20px;min-height:84px}
+.info b{font-weight:700}
+
+#achar{background:var(--night);color:#faf6ef}
+.q{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.q.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.q button{background:#173252;text-align:left;padding:20px;border-radius:16px;font-weight:500;line-height:1.45;transition:background .2s,color .2s}
+.q button:hover{background:#234468}.q [aria-pressed=true],.q [aria-pressed=true]:hover{background:var(--beige);color:var(--ink)}
+.q b{display:block;font-size:24px;letter-spacing:-.03em;line-height:1.2;margin-bottom:4px}
+#res{margin-top:28px}#res:empty{display:none}
+#res div{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between}
+#res h3{font-size:28px;margin-bottom:6px}#res .btn{background:var(--beige);color:var(--ink)}
+[hidden]{display:none!important}
+
+.plan{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:start;scroll-margin-top:16px}
+.plan img,.art{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;display:block}
+.art{background:#12305a;color:var(--beige);display:flex;flex-direction:column;justify-content:center;padding:7%;font-weight:800;font-size:clamp(34px,5vw,60px);letter-spacing:-.05em;line-height:1}
+.art span{font-size:17px;font-weight:500;letter-spacing:0;color:#faf6ef;margin-top:12px;line-height:1.4}
+.plan h2{margin-bottom:14px;font-size:clamp(30px,3.6vw,42px)}
+.nums{display:flex;flex-wrap:wrap;gap:12px 20px;margin:22px 0}
+.nums b{display:block;font-size:34px;line-height:1.1;letter-spacing:-.04em}
+.nums span{font-size:14px}
+dl{margin:0 0 24px;display:grid;gap:12px}dt{font-weight:700}dd{margin:0;max-width:62ch}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.dark{background:var(--night);color:#faf6ef}.dark .main{background:var(--beige);color:var(--ink)}
+.sand{background:var(--sand)}
+
+#como ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+#como li h3{margin-bottom:6px}
+#como{background:var(--beige)}
+footer{background:var(--night);color:#faf6ef;text-align:center}
+footer img{width:52px;filter:invert(1) brightness(2);margin-bottom:20px}footer h2{max-width:16ch;margin:0 auto 14px}footer p{margin:auto}
+@media(min-width:1100px){#at{grid-template-columns:repeat(39,minmax(0,1fr))}#nt{grid-template-columns:repeat(27,minmax(0,1fr))}}
+@media(min-width:761px){.plan>img,.art{position:sticky;top:24px}}
+@media(max-width:760px){
+#binfo:not(:empty){position:fixed;z-index:5;left:12px;right:12px;bottom:12px;background:#fff;padding:16px 18px;border-radius:16px;box-shadow:0 8px 30px #0006}
+.intro,.info,.plan,#como ol,.q,.q.two{grid-template-columns:minmax(0,1fr)}
+.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.shelf{--h:124px}.acts .btn{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header id="topo" class="band"><div class="in">
+<div class="head"><img src="logo.png" alt="Ponte BH"><span>Tema do ano: Devoção</span></div>
+<div class="intro"><h1>Planos Bíblicos 2027</h1><p>Escolha um plano e veja quais livros da Bíblia você vai ler em um ano. Toque em um livro para saber em quais planos ele está.</p></div>
+<div class="tabs" id="tabs" role="group" aria-label="Escolha um plano"></div>
+<h3 class="lbl">Antigo Testamento</h3><div class="shelf" id="at"></div>
+<h3 class="lbl">Novo Testamento</h3><div class="shelf" id="nt"></div>
+<div class="info" aria-live="polite"><p id="pinfo"></p><p id="binfo"></p></div>
+</div></header>
+
+<section id="achar" class="band"><div class="in">
+<h2>Qual plano combina com você?</h2>
+<div class="q" id="q1" role="group" aria-label="Quantos capítulos por dia">
+<button data-r="um" aria-pressed="false"><b>1 capítulo por dia</b>Quero criar o hábito e não parar.</button>
+<button data-r="dois" aria-pressed="false"><b>2 capítulos por dia</b>Quero ler Antigo e Novo Testamento.</button>
+<button data-r="rr" aria-pressed="false"><b>Cerca de 4 por dia</b>Quero ler a Bíblia inteira em um ano.</button></div>
+<div id="q2w" hidden><h3 style="margin-top:32px">E o que mais chama sua atenção?</h3>
+<div class="q two" id="q2" role="group" aria-label="Ênfase da leitura">
+<button data-r="a" aria-pressed="false"><b>O fio da história</b>Da criação à promessa de restauração, passando também por livros poéticos e de sabedoria.</button>
+<button data-r="b" aria-pressed="false"><b>A voz dos profetas</b>História e profecia, com mais espaço para os livros proféticos.</button></div></div>
+<div id="res" aria-live="polite"></div>
+</div></section>
+
+<main>
+<section class="band"><article class="in plan" id="plano-um">
+<img src="um.jpg" alt="Capa do plano 1 por dia, todo dia: Bíblia aberta sobre a mesa, ao lado da janela">
+<div><h2>Um Capítulo por Dia, Todo Dia</h2><p>Para quem quer construir o hábito da leitura. É um capítulo por dia durante um ano, porque ler todos os dias importa mais do que ler muito.</p>
+<div class="nums"><div><b>1</b><span>capítulo por dia</span></div><div><b>365</b><span>dias</span></div></div>
+<dl><div><dt>O que você lê</dt><dd>O Novo Testamento completo, Provérbios e uma seleção de Salmos.</dd></div><div><dt>Dia 1</dt><dd>Mateus 1</dd></div></dl><div class="acts" data-p="um"></div></div></article></section>
+
+<section class="band dark"><article class="in plan" id="plano-a">
+<img src="capa-redencao.jpg" alt="Capa do plano A Grande História da Redenção">
+<div><h2>A Grande História da Redenção</h2><p>Da criação e da formação do povo de Deus às promessas de restauração, até a vida, morte e ressurreição de Jesus e o nascimento da Igreja. Um ano para enxergar a unidade da Palavra, com Cristo no centro.</p>
+<div class="nums"><div><b>2</b><span>capítulos por dia</span></div><div><b>613</b><span>capítulos do Antigo Testamento</span></div><div><b>117</b><span>capítulos do Novo Testamento</span></div></div>
+<dl><div><dt>O que você lê</dt><dd>Pentateuco, os quatro Evangelhos e Atos na íntegra, com livros históricos, poéticos, sapienciais e proféticos.</dd></div>
+<div><dt>Só neste, entre os dois planos de 2 por dia</dt><dd>Eclesiastes, Cântico dos Cânticos, Lamentações, Obadias e Ageu.</dd></div>
+<div><dt>Fica de fora</dt><dd>Salmos, Provérbios, 1 e 2 Crônicas, Jó, Oseias, Zacarias, as cartas do Novo Testamento e Apocalipse.</dd></div><div><dt>Dia 1</dt><dd>Gênesis 1 e Mateus 1</dd></div></dl><div class="acts" data-p="a"></div></div></article></section>
+
+<section class="band sand"><article class="in plan" id="plano-b">
+<img src="capa-caminho.jpg" alt="Capa do plano As Escrituras e o Caminho da Fé">
+<div><h2>As Escrituras e o Caminho da Fé</h2><p>Diferentes vozes, gêneros e épocas: a história do povo de Deus, as palavras dos profetas, a vida e os ensinamentos de Jesus e o nascimento da Igreja. Um convite a caminhar com Deus em fidelidade, sabedoria e esperança.</p>
+<div class="nums"><div><b>2</b><span>capítulos por dia</span></div><div><b>613</b><span>capítulos do Antigo Testamento</span></div><div><b>117</b><span>capítulos do Novo Testamento</span></div></div>
+<dl><div><dt>O que você lê</dt><dd>Pentateuco, os quatro Evangelhos e Atos na íntegra, com livros históricos e mais ênfase nos profetas.</dd></div>
+<div><dt>Só neste, entre os dois planos de 2 por dia</dt><dd>Oseias e Zacarias.</dd></div>
+<div><dt>Fica de fora</dt><dd>Salmos, Provérbios, 1 e 2 Crônicas, Jó, Eclesiastes, Cântico dos Cânticos, Lamentações, Obadias, Ageu, as cartas do Novo Testamento e Apocalipse.</dd></div><div><dt>Dia 1</dt><dd>Gênesis 1 e Mateus 1</dd></div></dl><div class="acts" data-p="b"></div></div></article></section>
+
+<section class="band"><article class="in plan" id="plano-rr">
+<div class="art">Robert Roberts<span>A Bíblia inteira em um ano, com o Novo Testamento duas vezes</span></div>
+<div><h2>Robert Roberts</h2><p>Um clássico criado há mais de 100 anos, para quem quer um ritmo mais intenso. A cada dia, você lê trechos do Antigo e do Novo Testamento.</p>
+<div class="nums"><div><b>Cerca de 4</b><span>capítulos por dia</span></div><div><b>66</b><span>livros</span></div><div><b>2 vezes</b><span>o Novo Testamento</span></div></div>
+<dl><div><dt>O que você lê</dt><dd>Todo o Antigo Testamento uma vez e todo o Novo Testamento duas vezes.</dd></div><div><dt>Dia 1</dt><dd>Gênesis 1 e 2, Salmos 1 e 2, Mateus 1 e 2. Alguns dias, como este, passam de quatro capítulos.</dd></div></dl><div class="acts" data-p="rr"></div></div></article></section>
+</main>
+
+<section id="como" class="band"><div class="in"><h2>Vamos ler juntos</h2><ol>
+<li><h3>Abra o convite</h3><p>Toque em “Ler com a gente” no plano que você escolheu. O link abre no YouVersion, o aplicativo da Bíblia.</p></li>
+<li><h3>Entre com sua conta</h3><p>Aceite o convite para participar do grupo de leitura. Se preferir ler por conta própria, use “Ver o plano”.</p></li>
+<li><h3>Chame alguém</h3><p>Copie o convite e envie para a família, os amigos ou o seu grupo.</p></li></ol></div></section>
+<footer class="band"><img src="logo.png" alt=""><h2>Uma vida inteira para a glória de Deus</h2><p>Ponte BH, 2027</p></footer>
+
+<script>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const AT='Gênesis 50,Êxodo 40,Levítico 27,Números 36,Deuteronômio 34,Josué 24,Juízes 21,Rute 4,1 Samuel 31,2 Samuel 24,1 Reis 22,2 Reis 25,1 Crônicas 29,2 Crônicas 36,Esdras 10,Neemias 13,Ester 10,Jó 42,Salmos 150,Provérbios 31,Eclesiastes 12,Cântico dos Cânticos 8,Isaías 66,Jeremias 52,Lamentações 5,Ezequiel 48,Daniel 12,Oseias 14,Joel 3,Amós 9,Obadias 1,Jonas 4,Miqueias 7,Naum 3,Habacuque 3,Sofonias 3,Ageu 2,Zacarias 14,Malaquias 4';
+const NT='Mateus 28,Marcos 16,Lucas 24,João 21,Atos 28,Romanos 16,1 Coríntios 16,2 Coríntios 13,Gálatas 6,Efésios 6,Filipenses 4,Colossenses 4,1 Tessalonicenses 5,2 Tessalonicenses 3,1 Timóteo 6,2 Timóteo 4,Tito 3,Filemom 1,Hebreus 13,Tiago 5,1 Pedro 5,2 Pedro 3,1 João 5,2 João 1,3 João 1,Judas 1,Apocalipse 22';
+const S={'Cântico dos Cânticos':'Cânticos','1 Tessalonicenses':'1 Tessal.','2 Tessalonicenses':'2 Tessal.',Deuteronômio:'Deuteron.'};
+const parse=(s,nt)=>s.split(',').map(x=>{const i=x.lastIndexOf(' ');return{n:x.slice(0,i),c:+x.slice(i+1),nt}});
+const B=[...parse(AT,0),...parse(NT,1)];
+const nem='Salmos,Provérbios,1 Crônicas,2 Crônicas,Jó'.split(','),soA='Eclesiastes,Cântico dos Cânticos,Lamentações,Obadias,Ageu'.split(','),soB=['Oseias','Zacarias'];
+const base=b=>b.nt?B.indexOf(b)<44:!nem.includes(b.n);
+const P={
+um:{t:'Um por dia',s:'Novo Testamento e mais',f:'Um Capítulo por Dia, Todo Dia',has:b=>b.nt||b.n=='Salmos'||b.n=='Provérbios',i:'O Novo Testamento completo, Provérbios e uma seleção de Salmos.',v:'https://www.bible.com/pt/reading-plans/65249',c:'https://bible.com/reading-plans/65249/together/83584417/invitation?token=ggz0vJEEh232e9YGH45gDg&source=share'},
+a:{t:'História da Redenção',s:'2 por dia',f:'A Grande História da Redenção',has:b=>base(b)&&!soB.includes(b.n),only:soA,i:'730 capítulos em 365 dias. Em marrom, os livros que não estão no outro plano de 2 por dia.',v:'https://www.bible.com/pt/reading-plans/82293',c:'https://bible.com/reading-plans/82293/together/83584440/invitation?token=KI-c6EL_vfh5rExST-bZ_g&source=share'},
+b:{t:'Caminho da Fé',s:'2 por dia',f:'As Escrituras e o Caminho da Fé',has:b=>base(b)&&!soA.includes(b.n),only:soB,i:'730 capítulos em 365 dias. Em marrom, os livros que não estão no outro plano de 2 por dia.',v:'https://www.bible.com/pt/reading-plans/82294',c:'https://bible.com/reading-plans/82294/together/83584432/invitation?token=GGdmXlPjzL1pkU1o9VQPNA&source=share'},
+rr:{t:'Robert Roberts',s:'Cerca de 4 por dia',f:'Robert Roberts',has:()=>true,i:'Todos os 66 livros, com o Novo Testamento lido duas vezes.',v:'https://www.bible.com/pt/reading-plans/1',c:'https://bible.com/reading-plans/1/together/83584441/invitation?token=kdmBM_mUfnGUipscFHkcRg&source=share'}};
+let cur='a',sel=-1;
+$('#tabs').innerHTML=Object.entries(P).map(([k,p])=>`<button data-k="${k}">${p.t}<small>${p.s}</small></button>`).join('');
+const cap=n=>n+(n>1?' capítulos':' capítulo');
+const spine=(b,i)=>`<button class="bk" data-i="${i}" aria-label="${b.n}, ${cap(b.c)}" style="--n:${i%39};--t:${Math.round(66+Math.sqrt(b.c/150)*29)}%"><i>${S[b.n]||b.n}</i></button>`;
+$('#at').innerHTML=B.slice(0,39).map(spine).join('');
+$('#nt').innerHTML=B.slice(39).map((b,i)=>spine(b,i+39)).join('');
+function draw(){
+ const p=P[cur],on=B.filter(p.has);
+ $$('#tabs button').forEach(e=>e.setAttribute('aria-pressed',e.dataset.k==cur));
+ $$('.bk').forEach((e,i)=>{e.classList.toggle('on',!!p.has(B[i]));e.classList.toggle('only',!!p.only?.includes(B[i].n));e.classList.toggle('sel',i==sel)});
+ $('#pinfo').innerHTML=`<b>${p.f}: ${on.length} livros.</b> ${p.i} <a href="#plano-${cur}" style="color:inherit;font-weight:600">Conhecer o plano</a>`;
+ if(sel<0)$('#binfo').textContent='';
+ else{const b=B[sel],l=Object.values(P).filter(q=>q.has(b)).map(q=>q.f);
+ $('#binfo').innerHTML=`<b>${b.n}, ${cap(b.c)}.</b> ${l.length==4?'Está nos quatro planos.':'Está em: '+l.join('; ')+'.'}${b.n=='Salmos'?' No plano de um por dia, só uma seleção.':''}`}
+}
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(b){cur=b.dataset.k;draw()}};
+$$('.shelf').forEach(s=>s.onclick=e=>{const b=e.target.closest('.bk');if(b){sel=sel==b.dataset.i?-1:+b.dataset.i;draw()}});
+const press=(g,b)=>g.querySelectorAll('button').forEach(e=>e.setAttribute('aria-pressed',e==b));
+function result(k){const p=P[k];cur=k;draw();$('#res').innerHTML=`<div><section><h3>${p.f}</h3><p>${p.i.split(' Em marrom')[0]}</p></section><a class="btn" href="#plano-${k}">Conhecer este plano</a></div>`}
+$('#q1').onclick=e=>{const b=e.target.closest('button');if(!b)return;press($('#q1'),b);press($('#q2'),null);const d=b.dataset.r=='dois';$('#q2w').hidden=!d;d?$('#res').innerHTML='':result(b.dataset.r)};
+$('#q2').onclick=e=>{const b=e.target.closest('button');if(b){press($('#q2'),b);result(b.dataset.r)}};
+$$('.acts').forEach(d=>{const p=P[d.dataset.p];
+ d.innerHTML=`<a class="btn main" target="_blank" rel="noopener" href="${p.c.replace(/&/g,'&amp;')}">Ler com a gente</a><a class="btn line" target="_blank" rel="noopener" href="${p.v}">Ver o plano</a><button class="btn">Copiar convite</button>`;
+ const b=d.querySelector('button');b.onclick=async()=>{try{await navigator.clipboard.writeText(`Você gostaria de ler comigo o Plano Bíblico "${p.f}"? ${p.c}`);b.textContent='Convite copiado'}catch{b.textContent='Não foi possível copiar'}setTimeout(()=>b.textContent='Copiar convite',2200)}});
+const io=new IntersectionObserver(([e])=>{if(!e.isIntersecting&&sel>=0){sel=-1;draw()}});io.observe($('#topo'));
+draw();
+}</script></body></html>
