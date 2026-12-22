@@ -8,7 +8,7 @@
 <meta property="og:url" content="https://comunicaponte.github.io/planos-biblicos-2027/">
 <meta property="og:image" content="https://comunicaponte.github.io/planos-biblicos-2027/capa-caminho.jpg">
 <link rel="icon" href="logo.png">
-<meta name="claude:search" content="Página da Ponte BH que apresenta os planos de leitura bíblica para 2027. A pessoa escolhe um plano e vê uma estante com os 66 livros da Bíblia acender, toca nos livros, responde a duas perguntas para achar seu plano e abre o convite no YouVersion. Visual bege, marrom, branco e azul-escuro, com lombadas de livros ilustradas.">
+<meta name="claude:search" content="Página da Ponte BH que apresenta os planos de leitura bíblica para 2027. A pessoa responde a uma ou duas perguntas para achar seu plano, lê sobre os quatro planos e abre o convite no YouVersion. No final, uma estante interativa com os 66 livros da Bíblia mostra o que cada plano inclui. Visual bege, marrom, branco e azul-escuro.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -29,7 +29,7 @@ button,.btn{font:600 16px/1.2 Inter,system-ui,sans-serif;min-height:48px;padding
 .btn:hover{transform:translateY(-2px)}
 .main{background:var(--ink);color:#fff}.line{box-shadow:inset 0 0 0 1.5px currentColor}
 
-#topo{background:var(--beige);padding-top:24px;padding-bottom:clamp(32px,4vw,56px)}
+#topo{background:var(--beige);padding-top:24px;padding-bottom:clamp(36px,5vw,72px)}
 .head{display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:600;margin-bottom:clamp(24px,3vw,40px)}
 .head img{width:42px;display:block}
 .intro{display:grid;grid-template-columns:auto minmax(0,38ch);justify-content:space-between;align-items:end;gap:16px 48px}
@@ -76,7 +76,7 @@ dl{margin:0 0 24px;display:grid;gap:12px}dt{font-weight:700}dd{margin:0;max-widt
 
 #como ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 #como li h3{margin-bottom:6px}
-#como{background:var(--beige)}
+#como{background:var(--night);color:#faf6ef}#livros{background:var(--beige)}
 footer{background:var(--night);color:#faf6ef;text-align:center}
 footer img{width:52px;filter:invert(1) brightness(2);margin-bottom:20px}footer h2{max-width:16ch;margin:0 auto 14px}footer p{margin:auto}
 @media(min-width:1100px){#at{grid-template-columns:repeat(39,minmax(0,1fr))}#nt{grid-template-columns:repeat(27,minmax(0,1fr))}}
@@ -90,11 +90,7 @@ footer img{width:52px;filter:invert(1) brightness(2);margin-bottom:20px}footer h
 </style></head><body>
 <header id="topo" class="band"><div class="in">
 <div class="head"><img src="logo.png" alt="Ponte BH"><span>Tema do ano: Devoção</span></div>
-<div class="intro"><h1>Planos Bíblicos 2027</h1><p>Escolha um plano e veja quais livros da Bíblia você vai ler em um ano. Toque em um livro para saber em quais planos ele está.</p></div>
-<div class="tabs" id="tabs" role="group" aria-label="Escolha um plano"></div>
-<h3 class="lbl">Antigo Testamento</h3><div class="shelf" id="at"></div>
-<h3 class="lbl">Novo Testamento</h3><div class="shelf" id="nt"></div>
-<div class="info" aria-live="polite"><p id="pinfo"></p><p id="binfo"></p></div>
+<div class="intro"><h1>Planos Bíblicos 2027</h1><p>Uma proposta de leitura para vivermos um ano inteiro na presença de Deus. Escolha seu plano e leia com a gente.</p></div>
 </div></header>
 
 <section id="achar" class="band"><div class="in">
@@ -142,8 +138,15 @@ footer img{width:52px;filter:invert(1) brightness(2);margin-bottom:20px}footer h
 
 <section id="como" class="band"><div class="in"><h2>Vamos ler juntos</h2><ol>
 <li><h3>Abra o convite</h3><p>Toque em “Ler com a gente” no plano que você escolheu. O link abre no YouVersion, o aplicativo da Bíblia.</p></li>
-<li><h3>Entre com sua conta</h3><p>Aceite o convite para participar do grupo de leitura. Se preferir ler por conta própria, use “Ver o plano”.</p></li>
+<li><h3>Entre com sua conta</h3><p>Aceite o convite para participar do nosso grupo de leitura.</p></li>
 <li><h3>Chame alguém</h3><p>Copie o convite e envie para a família, os amigos ou o seu grupo.</p></li></ol></div></section>
+<section id="livros" class="band"><div class="in">
+<h2>Quais livros você vai ler?</h2><p style="margin-top:14px">Escolha um plano para ver os livros dele na estante. Toque em um livro para saber em quais planos ele está.</p>
+<div class="tabs" id="tabs" role="group" aria-label="Escolha um plano"></div>
+<h3 class="lbl">Antigo Testamento</h3><div class="shelf" id="at"></div>
+<h3 class="lbl">Novo Testamento</h3><div class="shelf" id="nt"></div>
+<div class="info" aria-live="polite"><p id="pinfo"></p><p id="binfo"></p></div>
+</div></section>
 <footer class="band"><img src="logo.png" alt=""><h2>Uma vida inteira para a glória de Deus</h2><p>Ponte BH, 2027</p></footer>
 
 <script>{
@@ -156,10 +159,10 @@ const B=[...parse(AT,0),...parse(NT,1)];
 const nem='Salmos,Provérbios,1 Crônicas,2 Crônicas,Jó'.split(','),soA='Eclesiastes,Cântico dos Cânticos,Lamentações,Obadias,Ageu'.split(','),soB=['Oseias','Zacarias'];
 const base=b=>b.nt?B.indexOf(b)<44:!nem.includes(b.n);
 const P={
-um:{t:'Um por dia',s:'Novo Testamento e mais',f:'Um Capítulo por Dia, Todo Dia',has:b=>b.nt||b.n=='Salmos'||b.n=='Provérbios',i:'O Novo Testamento completo, Provérbios e uma seleção de Salmos.',v:'https://www.bible.com/pt/reading-plans/65249',c:'https://bible.com/reading-plans/65249/together/83584417/invitation?token=ggz0vJEEh232e9YGH45gDg&source=share'},
-a:{t:'História da Redenção',s:'2 por dia',f:'A Grande História da Redenção',has:b=>base(b)&&!soB.includes(b.n),only:soA,i:'730 capítulos em 365 dias. Em marrom, os livros que não estão no outro plano de 2 por dia.',v:'https://www.bible.com/pt/reading-plans/82293',c:'https://bible.com/reading-plans/82293/together/83584440/invitation?token=KI-c6EL_vfh5rExST-bZ_g&source=share'},
-b:{t:'Caminho da Fé',s:'2 por dia',f:'As Escrituras e o Caminho da Fé',has:b=>base(b)&&!soA.includes(b.n),only:soB,i:'730 capítulos em 365 dias. Em marrom, os livros que não estão no outro plano de 2 por dia.',v:'https://www.bible.com/pt/reading-plans/82294',c:'https://bible.com/reading-plans/82294/together/83584432/invitation?token=GGdmXlPjzL1pkU1o9VQPNA&source=share'},
-rr:{t:'Robert Roberts',s:'Cerca de 4 por dia',f:'Robert Roberts',has:()=>true,i:'Todos os 66 livros, com o Novo Testamento lido duas vezes.',v:'https://www.bible.com/pt/reading-plans/1',c:'https://bible.com/reading-plans/1/together/83584441/invitation?token=kdmBM_mUfnGUipscFHkcRg&source=share'}};
+um:{t:'Um por dia',s:'Novo Testamento e mais',f:'Um Capítulo por Dia, Todo Dia',has:b=>b.nt||b.n=='Salmos'||b.n=='Provérbios',i:'O Novo Testamento completo, Provérbios e uma seleção de Salmos.',c:'https://bible.com/reading-plans/65249/together/83584417/invitation?token=ggz0vJEEh232e9YGH45gDg&source=share'},
+a:{t:'História da Redenção',s:'2 por dia',f:'A Grande História da Redenção',has:b=>base(b)&&!soB.includes(b.n),only:soA,i:'730 capítulos em 365 dias. Em marrom, os livros que não estão no outro plano de 2 por dia.',c:'https://bible.com/reading-plans/82293/together/83584440/invitation?token=KI-c6EL_vfh5rExST-bZ_g&source=share'},
+b:{t:'Caminho da Fé',s:'2 por dia',f:'As Escrituras e o Caminho da Fé',has:b=>base(b)&&!soA.includes(b.n),only:soB,i:'730 capítulos em 365 dias. Em marrom, os livros que não estão no outro plano de 2 por dia.',c:'https://bible.com/reading-plans/82294/together/83584432/invitation?token=GGdmXlPjzL1pkU1o9VQPNA&source=share'},
+rr:{t:'Robert Roberts',s:'Cerca de 4 por dia',f:'Robert Roberts',has:()=>true,i:'Todos os 66 livros, com o Novo Testamento lido duas vezes.',c:'https://bible.com/reading-plans/1/together/83584441/invitation?token=kdmBM_mUfnGUipscFHkcRg&source=share'}};
 let cur='a',sel=-1;
 $('#tabs').innerHTML=Object.entries(P).map(([k,p])=>`<button data-k="${k}">${p.t}<small>${p.s}</small></button>`).join('');
 const cap=n=>n+(n>1?' capítulos':' capítulo');
@@ -170,7 +173,7 @@ function draw(){
  const p=P[cur],on=B.filter(p.has);
  $$('#tabs button').forEach(e=>e.setAttribute('aria-pressed',e.dataset.k==cur));
  $$('.bk').forEach((e,i)=>{e.classList.toggle('on',!!p.has(B[i]));e.classList.toggle('only',!!p.only?.includes(B[i].n));e.classList.toggle('sel',i==sel)});
- $('#pinfo').innerHTML=`<b>${p.f}: ${on.length} livros.</b> ${p.i} <a href="#plano-${cur}" style="color:inherit;font-weight:600">Conhecer o plano</a>`;
+ $('#pinfo').innerHTML=`<b>${p.f}: ${on.length} livros.</b> ${p.i}`;
  if(sel<0)$('#binfo').textContent='';
  else{const b=B[sel],l=Object.values(P).filter(q=>q.has(b)).map(q=>q.f);
  $('#binfo').innerHTML=`<b>${b.n}, ${cap(b.c)}.</b> ${l.length==4?'Está nos quatro planos.':'Está em: '+l.join('; ')+'.'}${b.n=='Salmos'?' No plano de um por dia, só uma seleção.':''}`}
@@ -178,12 +181,12 @@ function draw(){
 $('#tabs').onclick=e=>{const b=e.target.closest('button');if(b){cur=b.dataset.k;draw()}};
 $$('.shelf').forEach(s=>s.onclick=e=>{const b=e.target.closest('.bk');if(b){sel=sel==b.dataset.i?-1:+b.dataset.i;draw()}});
 const press=(g,b)=>g.querySelectorAll('button').forEach(e=>e.setAttribute('aria-pressed',e==b));
-function result(k){const p=P[k];cur=k;draw();$('#res').innerHTML=`<div><section><h3>${p.f}</h3><p>${p.i.split(' Em marrom')[0]}</p></section><a class="btn" href="#plano-${k}">Conhecer este plano</a></div>`}
+function result(k){const p=P[k];cur=k;draw();$('#res').innerHTML=`<div><section><h3>${p.f}</h3><p>${p.i.split(' Em marrom')[0]}</p></section><a class="btn" target="_blank" rel="noopener" href="${p.c.replace(/&/g,'&amp;')}">Ler com a gente</a></div>`}
 $('#q1').onclick=e=>{const b=e.target.closest('button');if(!b)return;press($('#q1'),b);press($('#q2'),null);const d=b.dataset.r=='dois';$('#q2w').hidden=!d;d?$('#res').innerHTML='':result(b.dataset.r)};
 $('#q2').onclick=e=>{const b=e.target.closest('button');if(b){press($('#q2'),b);result(b.dataset.r)}};
 $$('.acts').forEach(d=>{const p=P[d.dataset.p];
- d.innerHTML=`<a class="btn main" target="_blank" rel="noopener" href="${p.c.replace(/&/g,'&amp;')}">Ler com a gente</a><a class="btn line" target="_blank" rel="noopener" href="${p.v}">Ver o plano</a><button class="btn">Copiar convite</button>`;
+ d.innerHTML=`<a class="btn main" target="_blank" rel="noopener" href="${p.c.replace(/&/g,'&amp;')}">Ler com a gente</a><button class="btn line">Copiar convite</button>`;
  const b=d.querySelector('button');b.onclick=async()=>{try{await navigator.clipboard.writeText(`Você gostaria de ler comigo o Plano Bíblico "${p.f}"? ${p.c}`);b.textContent='Convite copiado'}catch{b.textContent='Não foi possível copiar'}setTimeout(()=>b.textContent='Copiar convite',2200)}});
-const io=new IntersectionObserver(([e])=>{if(!e.isIntersecting&&sel>=0){sel=-1;draw()}});io.observe($('#topo'));
+const io=new IntersectionObserver(([e])=>{if(!e.isIntersecting&&sel>=0){sel=-1;draw()}});io.observe($('#livros'));
 draw();
 }</script></body></html>
